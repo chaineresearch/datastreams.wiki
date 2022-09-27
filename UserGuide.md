@@ -28,7 +28,7 @@ On any marketplace page click the ”Publish” link in the menu bar. This will 
 
 **Asset Type:** Click “Datastream” to select the streaming data type. 
 
-<img width="1440" alt="PublishingFormMetadataInputs" src="https://user-images.githubusercontent.com/912545/192606839-8ada3d94-5e46-4af0-a9e5-71a89218ce97.png">
+<img width="1440" alt="Publishing Form Metadata Inputs" src="https://user-images.githubusercontent.com/912545/192606839-8ada3d94-5e46-4af0-a9e5-71a89218ce97.png">
 
 **Title:** Fill in a concise title. 
 
@@ -44,6 +44,10 @@ If all the required fields are filled in the “Continue” button will activate
 
 ### Access subform
 
-<img width="1440" alt="PublishingFormAccess" src="https://user-images.githubusercontent.com/912545/192609417-b87f3e11-c3b4-4e52-820f-83a6882ac039.png">
+<img width="1440" alt="Publishing Form Access" src="https://user-images.githubusercontent.com/912545/192609417-b87f3e11-c3b4-4e52-820f-83a6882ac039.png">
 
-**Datatoken:**
+**Datatoken:** This is a suggested naming for the datatoken of your new asset. If for some reason you don't like it click the little reload icon at the right to generate a new name.
+
+**Provider URL:** This field is automatically filled in with the Ocean Protocol provider. Unless you're doing advanced publishing you shouldn't change it. 
+
+<img width="1440" alt="Publishing Form Access Inputs" src="https://user-images.githubusercontent.com/912545/192610576-fa72358e-e38a-4ec1-a305-ecdf47772514.png">
