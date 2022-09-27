@@ -8,7 +8,7 @@ _Note: In order to test please visit our fork at [https://datastreams-ocean-prot
 
 To make use of the marketplace the first step is to connect your wallet. Then you can make use of various Ethereum networks. 
 
-We're using MetaMask for these docs. Click the ”Connect Wallet” button and follow the instructions. 
+We're using MetaMask for these docs. Click the ”Connect Wallet” button and follow the MetaMask instructions. 
 
 <img width="1440" alt="MarketplaceMenuBar" src="https://user-images.githubusercontent.com/912545/192601551-95732ae0-699c-44f6-9d9e-0ea4823a37e7.png">
 
@@ -18,5 +18,13 @@ Once connected you can choose a network in MetaMask. You can filter for the same
 
 ## Publishing a Streaming Asset
 
-On any marketplace page click the "Publish" link in the menu bar. This will bring you to the publishing form. The form has five parts. Following are the steps required for each subform. 
+On any marketplace page click the ”Publish” link in the menu bar. This will bring you to the publishing form. The form has five parts. Following are the steps required for each subform, with a description for each field. 
+
+<img width="1440" alt="Publishing Form Metadata" src="https://user-images.githubusercontent.com/912545/192605786-ef2ffcba-4937-490b-8f26-3f0411544034.png">
+
+### Metadata subform
+
+**Data NFT:** The first field contains an auto-generated image for the Ocean Data NFT that will be created. You can use it as is or click the little reload icon in the lower left of the image to generate another variant. 
+
+**Asset Type:** Click “Datastream” to select the streaming data type. 
 
