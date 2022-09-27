@@ -20,9 +20,9 @@ Once connected you can choose a network in MetaMask. You can filter for the same
 
 On any marketplace page click the ”Publish” link in the menu bar. This will bring you to the publishing form. The form has five parts. Following are the steps required for each subform, with a description for each field. 
 
-<img width="1440" alt="Publishing Form Metadata" src="https://user-images.githubusercontent.com/912545/192605786-ef2ffcba-4937-490b-8f26-3f0411544034.png">
-
 ### Metadata subform
+
+<img width="1440" alt="Publishing Form Metadata" src="https://user-images.githubusercontent.com/912545/192605786-ef2ffcba-4937-490b-8f26-3f0411544034.png">
 
 **Data NFT:** The first field contains an auto-generated image for the Ocean Data NFT that will be created. You can use it as is or click the little reload icon in the lower left of the image to generate another variant. 
 
@@ -43,5 +43,7 @@ On any marketplace page click the ”Publish” link in the menu bar. This will 
 If all the required fields are filled in the “Continue” button will activate and you can proceed. 
 
 ### Access subform
+
+<img width="1440" alt="PublishingFormAccess" src="https://user-images.githubusercontent.com/912545/192609417-b87f3e11-c3b4-4e52-820f-83a6882ac039.png">
 
 **Datatoken:**
