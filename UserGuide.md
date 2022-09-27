@@ -29,3 +29,19 @@ On any marketplace page click the ”Publish” link in the menu bar. This will 
 **Asset Type:** Click “Datastream” to select the streaming data type. 
 
 <img width="1440" alt="PublishingFormMetadataInputs" src="https://user-images.githubusercontent.com/912545/192606839-8ada3d94-5e46-4af0-a9e5-71a89218ce97.png">
+
+**Title:** Fill in a concise title. 
+
+**Description:** Add a description of the datastream. At least a few words are required. 
+
+**Author:** Fill in the name you'd like to be known as. 
+
+**Tags:** Create meaningful tags for the datastream. These will help it get found when users search. 
+
+**Terms & Conditions:** Click the checkbox to agree. 
+
+If all the required fields are filled in the “Continue” button will activate and you can proceed. 
+
+### Access subform
+
+**Datatoken:**
