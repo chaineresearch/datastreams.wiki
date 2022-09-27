@@ -6,7 +6,7 @@ _Note: In order to test please visit our fork at [https://datastreams-ocean-prot
 [Publishing a Streaming Asset](#publishing-a-streaming-asset)  \
 [Procuring a Streaming Asset](#procuring-a-streaming-asset)
 
-To make use of the marketplace the first step is to connect your wallet. Then you can make use of various Ethereum networks. 
+To make use of the marketplace the first step is to connect your wallet. Then you can access various Ethereum networks. 
 
 We're using MetaMask for these docs. Click the ”Connect Wallet” button and follow the MetaMask instructions. 
 
