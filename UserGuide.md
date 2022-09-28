@@ -2,7 +2,7 @@
 
 _Note: In order to test please visit our fork at [https://datastreams-ocean-protocol.vercel.app/](https://datastreams-ocean-protocol.vercel.app/)_
 
-### Table of Contents
+#### Table of Contents
 [Publishing a Streaming Asset](#publishing-a-streaming-asset)  \
 [Procuring a Streaming Asset](#procuring-a-streaming-asset)
 
@@ -51,3 +51,18 @@ If all the required fields are filled in the “Continue” button will activate
 **Provider URL:** This field is automatically filled in with the Ocean Protocol provider. Unless you're doing advanced publishing you shouldn't change it. 
 
 <img width="1440" alt="Publishing Form Access Inputs" src="https://user-images.githubusercontent.com/912545/192610576-fa72358e-e38a-4ec1-a305-ecdf47772514.png">
+
+**File:** Paste the URL of your datastream into the File field. The “Validate” button will activate. Click it and the app will verify the content at your URL.
+
+**Sample File:** Because a datastream is only useful if the developer understands its format, we suggest using this field to link to the API Docs. Or it can be used to link to another related resource. 
+
+**Timeout:** Choose how long you would like to make the stream available. 
+
+### Pricing subform
+
+<img width="720" alt="PublishingFormPricing" src="https://user-images.githubusercontent.com/912545/192679065-5922963b-8fd8-418e-af73-a21d5fc52007.png">
+
+**FIXED or FREE:** Decide if you would like to charge for this Datastream or make it freely available by clicking the corresponding button.
+
+**Price:** If you're charging, fill in the price you'd like to receive for this datastream. The price can have a decimal but it must be more than 1. 
+
