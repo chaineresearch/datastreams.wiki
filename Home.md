@@ -4,4 +4,4 @@ Welcome to the Streaming Data Asset Documentation!
 
 [UserGuide](UserGuide)
 
-TechnicalNotes
+[TechnicalNotes](TechnicalNotes)
