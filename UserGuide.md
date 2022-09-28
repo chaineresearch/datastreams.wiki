@@ -75,3 +75,11 @@ If all the required fields are filled in the “CONTINUE” button will activate
 <img width="1440" alt="Publishing Form Preview" src="https://user-images.githubusercontent.com/912545/192681141-52f404f7-a370-4bd2-bf2d-927244ab9e7a.png">
 
 The app displays a preview of how the new asset will look when published. Do a check of all the details. If anything is incorrect you can use the “BACK” button to re-edit. If everything checks out click the “CONTINUE” button. 
+
+### Submit subform
+
+![PublishingFormSubmit](https://user-images.githubusercontent.com/912545/192682230-62c26112-8bbc-429f-b318-8af03a2be939.png)
+
+Now it's time to publish the new Datastream. As described in the page, the app will go through three steps. These will require two transactions, one to create the tokens and a second to publish the DDO. 
+
+Click the “Submit” button. MetaMask will pop up. Review the transaction and click “Confirm”. Wait a few moments for the transaction to complete. 
