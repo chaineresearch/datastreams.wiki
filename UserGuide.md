@@ -84,15 +84,33 @@ Now it's time to publish the new Datastream. As described in the page, the app w
 
 Click the “Submit” button. MetaMask will pop up. Review the transaction and click “Confirm”. Wait a few moments for the transaction to complete. 
 
-<img width="236" alt="MetaMaskNotification" src="https://user-images.githubusercontent.com/912545/192684530-804bf58a-755d-4b6b-b858-5f08d263c7a8.png">
+<img width="236" alt="MetaMask Notification" src="https://user-images.githubusercontent.com/912545/192684530-804bf58a-755d-4b6b-b858-5f08d263c7a8.png">
 
 When the transaction goes through MetaMask will pop up again. Review the transaction and click “Confirm” again. 
 
-After a few moments the transaction will confirm and the new Streaming Data Asset will be created. 
+After a few moments the transaction will confirm and the new Streaming Data Asset will be created. You'll see a “Successfully published!” message. 
 
 Before clicking the “VIEW ASSET” button wait a few moments for the transaction to finalize. If you click too soon you'll get a Not Found page. 
 
-Once it's finalized you can view your new asset and try procuring it.
+Once it's finalized you can view your new asset and share it. You can also try procuring it.
+
+## Procuring a Streaming Asset
+
+There's a wide variety of assets available on the Marketplace. When you find a Steaming Data Asset that you'd like to procure the page will contain a “USE” sidebar. Here is the example we created to make these docs:
+
+<img width="1440" alt="Asset Example Page" src="https://user-images.githubusercontent.com/912545/192686546-d75b1946-a27e-4b0f-b86a-5fa8f4a853d8.png">
+
+On the left all the metadata about the asset is displayed. It includes a title, description, tags, and technical details. Since this is a Streaming Data Asset there is also a “STREAM DOCUMENTATION URL” element. 
+
+In the sidebar on the right the data type, price, and “SUBSCRIBE” button are present. There's also an indication of the Datastream Endpoint address. To get the full URL you must subscribe. 
+
+Click the “SUBSCRIBE FOR 1 DAY” button. MetaMask will pop up. You'll need to give permission for the Ocean Market to access your OCEAN (even if you don't have any and are procuring a free asset). 
+
+<img width="236" alt="MetaMask Permission Request" src="https://user-images.githubusercontent.com/912545/192687518-a6ca8bd7-d0b9-4d63-891e-b6cce187ab63.png">
+
+
+Review the transaction and click “Confirm”. Wait a few moments for the transaction to complete. 
+
 
 
 
