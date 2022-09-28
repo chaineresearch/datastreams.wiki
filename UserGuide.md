@@ -83,3 +83,16 @@ The app displays a preview of how the new asset will look when published. Do a c
 Now it's time to publish the new Datastream. As described in the page, the app will go through three steps. These will require two transactions, one to create the tokens and a second to publish the DDO. 
 
 Click the “Submit” button. MetaMask will pop up. Review the transaction and click “Confirm”. Wait a few moments for the transaction to complete. 
+
+<img width="236" alt="MetaMaskNotification" src="https://user-images.githubusercontent.com/912545/192684530-804bf58a-755d-4b6b-b858-5f08d263c7a8.png">
+
+When the transaction goes through MetaMask will pop up again. Review the transaction and click “Confirm” again. 
+
+After a few moments the transaction will confirm and the new Streaming Data Asset will be created. 
+
+Before clicking the “VIEW ASSET” button wait a few moments for the transaction to finalize. If you click too soon you'll get a Not Found page. 
+
+Once it's finalized you can view your new asset and try procuring it.
+
+
+
