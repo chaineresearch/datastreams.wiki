@@ -104,12 +104,29 @@ On the left all the metadata about the asset is displayed. It includes a title, 
 
 In the sidebar on the right the data type, price, and “SUBSCRIBE” button are present. There's also an indication of the Datastream Endpoint address. To get the full URL you must subscribe. 
 
+### Procurement Steps
+
 Click the “SUBSCRIBE FOR 1 DAY” button. MetaMask will pop up. You'll need to give permission for the Ocean Market to access your OCEAN (even if you don't have any and are procuring a free asset). 
 
 <img width="236" alt="MetaMask Permission Request" src="https://user-images.githubusercontent.com/912545/192687518-a6ca8bd7-d0b9-4d63-891e-b6cce187ab63.png">
 
+Click the “Confirm” button and wait a few moments. You only have to do this once. If you purchase more assets only one transaction will be required because you've already given access permission. 
 
-Review the transaction and click “Confirm”. Wait a few moments for the transaction to complete. 
+When the transaction goes through MetaMask will pop up again. 
+
+<img width="236" alt="MetaMaskProcurement" src="https://user-images.githubusercontent.com/912545/192688274-fb6b3177-7e42-40c2-aed9-fdee649b7f66.png">
+
+Review the transaction and click “Confirm” again. Wait a few moments for the transaction to complete. When it does you'll see an active “COPY FEED URL” button in the sidebar appear. 
+
+<img width="413" alt="AssetExampleCopyURL" src="https://user-images.githubusercontent.com/912545/192688827-f645e73f-f6a2-4ef6-b630-b379dea0c2cb.png">
+
+Click the “COPY FEED URL” button. A message will appear confirming that the feed URL is on your clipboard. Now you can use it in whatever app or function you wish. 
+
+### Accessing the Datastream
+
+If the Streaming Data Asset is a free asset you can immediately access the stream. 
+
+For paid assets the publisher will require that you connect your Web3 wallet (MetaMask) in order to ascertain that you've paid. Once your wallet is connected the check will be automated. The publisher will inspect the transaction you just completed. If all is well you'll start receiving the streaming data shortly. 
 
 
 
