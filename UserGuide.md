@@ -1,6 +1,6 @@
 # Streaming Data Asset User Guide
 
-_Note: In order to test please visit our fork at [https://datastreams-ocean-protocol.vercel.app/](https://datastreams-ocean-protocol.vercel.app/)_
+_Note: In order to test please visit our fork at [https://oceanmarket-datastreams.netlify.app/](https://oceanmarket-datastreams.netlify.app/)_
 
 #### Table of Contents
 [Publishing a Streaming Asset](#publishing-a-streaming-asset)  \
