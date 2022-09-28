@@ -40,7 +40,7 @@ On any marketplace page click the ”Publish” link in the menu bar. This will 
 
 **Terms & Conditions:** Click the checkbox to agree. 
 
-If all the required fields are filled in the “Continue” button will activate and you can proceed. 
+If all the required fields are filled in the “CONTINUE” button will activate and you can proceed. 
 
 ### Access subform
 
@@ -56,13 +56,22 @@ If all the required fields are filled in the “Continue” button will activate
 
 **Sample File:** Because a datastream is only useful if the developer understands its format, we suggest using this field to link to the API Docs. Or it can be used to link to another related resource. 
 
-**Timeout:** Choose how long you would like to make the stream available. 
+**Timeout:** Choose how long you would like to make the stream available. When done click the “CONTINUE” button.
 
 ### Pricing subform
 
-<img width="720" alt="PublishingFormPricing" src="https://user-images.githubusercontent.com/912545/192679065-5922963b-8fd8-418e-af73-a21d5fc52007.png">
+<img width="720" alt="Publishing Form Pricing" src="https://user-images.githubusercontent.com/912545/192679065-5922963b-8fd8-418e-af73-a21d5fc52007.png">
 
 **FIXED or FREE:** Decide if you would like to charge for this Datastream or make it freely available by clicking the corresponding button.
 
-**Price:** If you're charging, fill in the price you'd like to receive for this datastream. The price can have a decimal but it must be more than 1. 
+**Price:** If you're charging, fill in the price you'd like to receive for this Datastream. The price can have a decimal but it must be more than 1. Click the “CONTINUE” button to proceed.
 
+**Price (free):** If the asset will be free click the checkbox to confirm. Then click the “CONTINUE” button to proceed.
+
+**Community Swap Fee and Marketplace Fee:** For paid assets there are minor fees deducted from each payment. These fields are not editable. 
+
+### Preview subform
+
+<img width="1440" alt="Publishing Form Preview" src="https://user-images.githubusercontent.com/912545/192681141-52f404f7-a370-4bd2-bf2d-927244ab9e7a.png">
+
+The app displays a preview of how the new asset will look when published. Do a check of all the details. If anything is incorrect you can use the “BACK” button to re-edit. If everything checks out click the “CONTINUE” button. 
