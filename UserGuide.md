@@ -16,9 +16,11 @@ Once connected you can choose a network in MetaMask. You can filter for the same
 
 <img width="300" alt="MarketplaceNetworks" src="https://user-images.githubusercontent.com/912545/192603138-7b94df58-ca5d-4d86-a537-4d8f71b0d04d.png">
 
-If you need to add the Mumbai testnet to your MetaMask, go to https://mumbai.polygonscan.com/ and click the link in the footer.
+If you need to add the Mumbai testnet to your MetaMask, go to https://mumbai.polygonscan.com/ and click the "Add Mumbai Network" link in the footer.
 
 ## Publishing a Streaming Asset
+
+<img width="1440" alt="MarketplaceMenuBar" src="https://user-images.githubusercontent.com/912545/192601551-95732ae0-699c-44f6-9d9e-0ea4823a37e7.png">
 
 On any marketplace page click the ”Publish” link in the menu bar. This will bring you to the publishing form. The form has five parts. Following are the steps required for each subform, with a description for each field. 
 
